@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Inventario | Bluestack</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">Bluestack Insumos</div>
+        <ul class="nav-links">
+            <li><a href="#" onclick="location.href='index.html'">Cerrar Sesión</a></li>
+        </ul>
+    </nav>
+
+    <main class="dashboard-wrapper">
+        <header>
+            <h1>Panel de Control de Inventario</h1>
+        </header>
+
+        <section class="form-section glass-card">
+            <h3>Registrar Nuevo Producto</h3>
+            <div class="form-grid">
+                <input type="text" id="nombreProd" placeholder="Nombre del Producto">
+                <input type="text" id="loteProd" placeholder="Lote (Ej: LT-2026)">
+                <select id="clasiProd">
+                    <option value="" disabled selected>Clasificación...</option>
+                    <option value="Crítico">Crítico</option>
+                    <option value="Estándar">Estándar</option>
+                    <option value="Insumo">Insumo</option>
+                </select>
+                <button onclick="guardarProducto()" class="btn-add">Registrar</button>
+            </div>
+        </section>
+
+        <section class="table-section">
+            <article class="glass-card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Lote</th>
+                            <th>Clasificación</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaProductos"></tbody>
+                </table>
+            </article>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Sistema Conectado | BD: sistema_medico | v2.0</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
